@@ -11,6 +11,7 @@
   * Outside of scope of this document
   * Handle as part of authentication, or else outside of the protocol
 * REST Endpoints
+  * Everything is done using hypermedia. No IDs, just links to other resources.
   * Character Management
     * GET /characters
       * Default filter is all of my characters.
