@@ -36,7 +36,7 @@ Single element example
             "attributes": {
                 "name": "Swordfighting"
             },
-            "links"; {
+            "links": {
                 "self": "/ump/skills/swords"
             }
         }
