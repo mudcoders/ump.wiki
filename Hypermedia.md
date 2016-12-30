@@ -1,6 +1,6 @@
 Based upon JSON API, but with some tweaks to allow data on relationships and easier linking to included resources.
 
-Single element example 
+## Single element example 
 ```json
 {
     "data": {
